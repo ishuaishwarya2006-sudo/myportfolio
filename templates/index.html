@@ -1,0 +1,433 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>B. Renuka Aishwarya | Portfolio</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <a href="#home" class="logo">RA<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#internships">Internships</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="{{ url_for('resume') }}" class="nav-resume">My Resume ↗</a>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- Home Section -->
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+
+                <h1>Hello, I'm <span>Renuka Aishwarya</span></h1>
+
+                <h2>B.Tech Computer Science Student</h2>
+
+                <p class="intro">
+                    Passionate about technology, programming, data science
+                    and building meaningful digital solutions.
+                    I love learning new technologies and turning ideas into reality.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn primary">
+                        Explore My Work
+                    </a>
+
+                    <a href="{{ url_for('resume') }}" class="btn secondary">
+                        View Resume ↗
+                    </a>
+
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/ishuaishwarya2006-sudo"
+                       target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+
+                    <a href="https://www.linkedin.com/in/renuka-aishwarya-bitrakanti-a8040432b/"
+                       target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                </div>
+
+            </div>
+
+
+            <div class="profile-area">
+
+                <div class="profile-circle">
+
+                    <img
+                        src="{{ url_for('static', filename='images/profile.jpg') }}"
+                        alt="Renuka Aishwarya"
+                        onerror="this.style.display='none'; this.parentElement.classList.add('no-photo')"
+                    >
+
+                    <span class="profile-initials">RA</span>
+
+                </div>
+
+                <p>Learning • Creating • Growing</p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- About Section -->
+        <section id="about" class="section">
+
+            <p class="eyebrow">GET TO KNOW ME</p>
+
+            <h2 class="section-title">
+                About <span>Me</span>
+            </h2>
+
+            <div class="about-card">
+
+                <p>
+                    I am a Computer Science and Engineering student at
+                    Madanapalle Institute of Technology and Science.
+                    I am interested in software development, Data Science
+                    and Artificial Intelligence.
+                </p>
+
+                <p>
+                    I enjoy exploring new technologies, working on academic
+                    projects and continuously improving my technical skills.
+                    My goal is to become a skilled software professional
+                    and contribute to innovative projects.
+                </p>
+
+                <div class="education">
+
+                    <strong>Education</strong>
+
+                    <p>B.Tech – Computer Science and Engineering</p>
+
+                    <p>Madanapalle Institute of Technology and Science</p>
+
+                    <p>2024 – 2028</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+
+            <p class="eyebrow">WHAT I WORK WITH</p>
+
+            <h2 class="section-title">
+                Technical <span>Skills</span>
+            </h2>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">Python</div>
+                <div class="skill-card">Java</div>
+                <div class="skill-card">HTML</div>
+                <div class="skill-card">CSS</div>
+                <div class="skill-card">JavaScript</div>
+                <div class="skill-card">SQL</div>
+                <div class="skill-card">Data Science</div>
+                <div class="skill-card">Machine Learning</div>
+                <div class="skill-card">Flask</div>
+                <div class="skill-card">Computer Networks</div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+
+            <p class="eyebrow">MY WORK</p>
+
+            <h2 class="section-title">
+                Featured <span>Projects</span>
+            </h2>
+
+            <div class="project-grid">
+
+
+                <!-- Project 1 -->
+                <article class="project-card">
+
+                    <span class="project-number">01</span>
+
+                    <h3>
+                        Cloud Data Center Network Routing and Performance Analysis
+                    </h3>
+
+                    <p>
+                        Designed and analyzed a cloud data center network
+                        using Cisco Packet Tracer. Explored routing algorithms,
+                        shortest paths, routing tables and multiple network paths.
+                        Studied network performance concepts such as throughput,
+                        packet loss and delay, along with TCP and UDP protocols.
+                    </p>
+
+                    <div class="tags">
+
+                        <span>Cisco Packet Tracer</span>
+                        <span>Python</span>
+                        <span>Dijkstra's Algorithm</span>
+                        <span>Distance Vector</span>
+                        <span>TCP/UDP</span>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- Project 2 -->
+                <article class="project-card">
+
+                    <span class="project-number">02</span>
+
+                    <h3>Machine Learning Classification Projects</h3>
+
+                    <p>
+                        Practiced machine learning classification using Python.
+                        Worked on data preprocessing, handling categorical
+                        values, splitting datasets into training and testing
+                        sets, training classification models and evaluating
+                        their performance.
+                    </p>
+
+                    <div class="tags">
+
+                        <span>Python</span>
+                        <span>Scikit-learn</span>
+                        <span>KNN</span>
+                        <span>Decision Tree</span>
+                        <span>Data Preprocessing</span>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Internship Section -->
+        <section id="internships" class="section">
+
+            <p class="eyebrow">MY EXPERIENCE</p>
+
+            <h2 class="section-title">
+                Internship <span>Experience</span>
+            </h2>
+
+            <div class="experience-card">
+
+                <h3>Data Science and Machine Learning Internship</h3>
+
+                <p class="muted">Internship Experience</p>
+
+                <p>
+                    Gained practical exposure to data preprocessing,
+                    exploratory data analysis, machine learning algorithms
+                    and model evaluation using Python.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Certificates Section -->
+        <section id="certificates" class="section">
+
+            <p class="eyebrow">MY ACHIEVEMENTS</p>
+
+            <h2 class="section-title">
+                Certificates <span>&amp; Achievements</span>
+            </h2>
+
+            <div class="certificate-grid">
+
+
+                <div class="certificate-card">
+
+                    <h3>NPTEL – Big Data Computing</h3>
+
+                    <p>Course Certification</p>
+
+                    <a
+                        href="{{ url_for('certificate', filename='big-data.pdf') }}"
+                        target="_blank"
+                    >
+                        View Certificate ↗
+                    </a>
+
+                </div>
+
+
+
+                <div class="certificate-card">
+
+                    <h3>Data Science &amp; ML Internship</h3>
+
+                    <p>Internship Certification</p>
+
+                    <a
+                        href="{{ url_for('certificate', filename='internship.pdf') }}"
+                        target="_blank"
+                    >
+                        View Certificate ↗
+                    </a>
+
+                </div>
+
+
+
+                <div class="certificate-card">
+
+                    <h3>Additional Certifications</h3>
+
+                    <p>Technical learning and achievements</p>
+
+                    <a href="#contact">
+                        More Information ↗
+                    </a>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Resume Section -->
+        <section id="resume" class="section resume-section">
+
+            <p class="eyebrow">MY PROFESSIONAL PROFILE</p>
+
+            <h2 class="section-title">
+                My <span>Resume</span>
+            </h2>
+
+            <p>
+                Explore my educational background, skills and experience.
+            </p>
+
+            <a
+                href="{{ url_for('resume') }}"
+                target="_blank"
+                class="btn primary"
+            >
+                View My Resume ↗
+            </a>
+
+            <a
+                href="{{ url_for('download_resume') }}"
+                class="btn secondary"
+            >
+                Download Resume ↓
+            </a>
+
+        </section>
+
+
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+
+            <p class="eyebrow">LET'S CONNECT</p>
+
+            <h2 class="section-title">
+                Contact <span>Me</span>
+            </h2>
+
+            <form class="contact-form" action="/contact" method="POST">
+
+                <input
+                    type="text"
+                    name="name"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Your Email"
+                    required
+                >
+
+                <textarea
+                    name="message"
+                    placeholder="Your Message"
+                    rows="5"
+                    required
+                ></textarea>
+
+                <button type="submit" class="btn primary">
+                    Send Message
+                </button>
+
+            </form>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Renuka Aishwarya |
+            Designed &amp; Developed with dedication.
+        </p>
+
+    </footer>
+
+
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
